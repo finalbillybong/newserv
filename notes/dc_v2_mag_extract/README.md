@@ -7,8 +7,8 @@ This folder contains mag-feeding and mag-evolution data as used by PSO **Dreamca
 
 | What | File | Notes |
 |---|---|---|
-| Feeding tables + mag definitions | `system/item-tables/ItemPMT-dc-v2.prs` | Symlinks to `ItemPMT-pc-v2.prs` — DC V2 and PC V2 share a single binary table |
-| Evolution table (`evolution_number`) | `system/item-tables/ItemMagEdit-dc-v2.prs` | Symlinks to `ItemMagEdit-pc-v2.prs` |
+| Feeding tables + mag definitions | `system/item-tables/ItemPMT-dc-v2.prs` | Symlinks to `ItemPMT-pc-v2.prs` — DC V2 and PC V2 are the same game and ship byte-identical PMTs |
+| Evolution table (`evolution_number`) | `system/item-tables/ItemMagEdit-dc-v2.prs` | Symlinks to `ItemMagEdit-pc-v2.prs` (same reason) |
 | Evolution **rules** (hard‑coded C++) | `src/Items.cc`, `apply_mag_feed_result()` (lines 268–484) | Sega hardcoded the rules into the game client; they are NOT in any data file |
 | Mag strength flags | `src/ItemData.cc`, `compute_mag_strength_flags()` (lines 296–317) | |
 | `version_has_rare_mags` | `src/Items.cc:496`: `!is_v1_or_v2(c->version())` | **False for DC V2** — DC V2 cannot evolve into rare (level-100) mags |
